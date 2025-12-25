@@ -1,0 +1,46 @@
+# 1. FICHIERS SENSIBLES (MOT DE PASSE, CLÉS)
+.env
+.env.local
+.env.production
+.secret
+*.key
+*.pem
+
+# 2. DEPENDANCES (NOEUD, PYTHON, ETC.)
+node_modules/      # Si tu utilises npm/yarn
+__pycache__/       # Python
+vendor/            # PHP
+.pnpm-store/       # pnpm
+.yarn/             # Yarn 2+
+
+# 3. FICHIERS SYSTÈME
+.DS_Store          # Mac
+Thumbs.db          # Windows
+*.swp              # Vim
+*~                 # Backup files
+
+# 4. LOGS ET CACHE
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# 5. DOSSIERS DE BUILD
+/dist
+/build
+/out
+/.next
+
+# 6. FICHIERS D'IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# 7. TESTS ET COUVERTURE
+/coverage
+.nyc_output
+
+# 8. AUTRES
+*.tmp
+*.temp
+dump.rdb
